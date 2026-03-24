@@ -1,0 +1,14 @@
+eclipse.preferences.version=1
+encoding//webChao/src/main/java/dao/CartDao.java=UTF-8
+encoding//webChao/src/main/java/dao/ItemsDao.java=UTF-8
+encoding//webChao/src/main/java/entity/Cart.java=UTF-8
+encoding//webChao/src/main/java/entity/Cart_item.java=UTF-8
+encoding//webChao/src/main/java/entity/Items.java=UTF-8
+encoding//webChao/src/main/java/servlet/CartServlet.java=UTF-8
+encoding//webChao/src/main/java/servlet/HeadServlet.java=UTF-8
+encoding//webChao/src/main/java/servlet/ImageServlet.java=UTF-8
+encoding//webChao/src/main/java/servlet/LoginActionServlet.java=UTF-8
+encoding//webChao/src/main/java/servlet/RegisterActionServlet.java=UTF-8
+encoding//webChao/src/main/java/util/DBHelper.java=UTF-8
+encoding/<project>=UTF-8
+encoding/webChao=UTF-8
